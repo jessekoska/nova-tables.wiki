@@ -7,7 +7,7 @@
     ]"
     :columns="{
         'name': 'Name', 
-        'role': 'Task',
+        'role': 'Role',
         'year': 'Born' 
     }">
 </nova-table>
