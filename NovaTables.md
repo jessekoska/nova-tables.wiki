@@ -1,4 +1,4 @@
-## Examples:
+## Basic Example:
 
 ```vue
 <nova-table
