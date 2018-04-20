@@ -1,5 +1,3 @@
-## Basic Example:
-
 ```vue
 <nova-table
     :items="[
